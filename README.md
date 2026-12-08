@@ -1,9 +1,9 @@
 ### João Filipe
 
-*Always learning. Relaxed by default, heuristic by choice.*
+relaxed and heuristic
 
-Industrial Engineering and Management at Técnico, on exchange at TU Delft.
+currently in delft, nl
 
-Interested in optimization, simulation, operations research, machine learning, parallel computing, logistics and markets.
+combinatorial optimisation, stats, ml, evolutionary systems ?????? also very unemployed
 
-[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-filipe-495848249/) · [Email](mailto:joaofilipe.contact@gmail.com)
+[Email](mailto:joao.l.filipe@tecnico.ulisboa.pt)
